@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+  nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  nav a {
+    display: inline-block;
+    padding: 10px 14px;
+    min-height: 44px;
+    line-height: 24px;
+  }
+</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aishwarya Kadam | Contact</title>
+  <meta name="description" content="Get in touch with Aishwarya Kadam using this accessible contact form.">
+</head>
+<body>
+
+  <header>
+    <h1>Aishwarya Kadam</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Me</h2>
+
+      <form action="#" method="post">
+        <div>
+          <label for="name">Full Name:</label><br>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <br>
+        <div>
+          <label for="email">Email Address:</label><br>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <br>
+        <div>
+          <label for="message">Message:</label><br>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </div>
+        <br>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Aishwarya Kadam. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
